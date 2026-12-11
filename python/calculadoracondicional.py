@@ -59,7 +59,7 @@ while True:
         print("El resultado de la radiación es:", num1**(1/num2))
 
     elif opcion == "7":
-        print("¡Gracias por usar la calculadora!")
+        print("Gracias por estar aca brother")
         break
 
 
